@@ -20,7 +20,7 @@
 - Python
 - C
 
-### Web Development (if applicable)
+### Web Development 
 - HTML
 - CSS
 
